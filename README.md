@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved.** All HA DeskLink platforms — Windows, Linux and macOS — now live together in **[TechFlipsi/ha-desklink](https://github.com/TechFlipsi/ha-desklink)**: code, releases, issues and docs. The releases published here remain downloadable (repo is archived, read-only).
+>
+> **Dieses Repository ist umgezogen.** Alle HA-DeskLink-Plattformen — Windows, Linux und macOS — leben jetzt gemeinsam in **[TechFlipsi/ha-desklink](https://github.com/TechFlipsi/ha-desklink)**: Code, Releases, Issues und Doku. Die bisherigen Releases bleiben hier abrufbar (Repo archiviert, read-only).
+
 # HA DeskLink v5.0
 
 
